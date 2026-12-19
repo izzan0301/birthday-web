@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday — Aulia Adzkia Rahmah (Edition 20.0)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVIGASI ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Beranda Birthday Recap Aulia Adzkia Rahmah">
+        AAR<span>.20</span>
+      </a>
+
+      <!-- Tombol menu mobile (ikon hamburger) -->
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#recap">Recap</a></li>
+          <li><a href="#traits">Traits</a></li>
+          <li><a href="#wishes">Wishes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= KONTEN UTAMA ================= -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <p class="hero-badge">Golden Birthday Edition &bull; Dirilis Pada 20.12.2026</p>
+        <h1 class="hero-title">
+          Happy <span>Birthday</span>
+        </h1>
+        <p class="hero-subtitle">
+          Sedikit hadiah yang aku buat dan rangkuman untuk 20 tahun perjalanan wanita yang paling berarti.
+        </p>
+        <a href="#recap" class="btn-primary">Lihat Recap</a>
+
+        <!-- Quick Stats ala Portfolio -->
+        <dl class="hero-stats" aria-label="Statistik spesial ulang tahun">
+          <div class="stat-item">
+            <dt>Umur Aulia Sekarang</dt>
+            <dd>20</dd>
+          </div>
+          <div class="stat-item">
+            <dt>Tanggal Lahir Aulia</dt>
+            <dd>20 Des</dd>
+          </div>
+          <div class="stat-item">
+            <dt>Tahun Aulia Lahir</dt>
+            <dd>2006</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 2. PROFIL / ABOUT SECTION -->
+    <section id="profile" class="profile">
+      <div class="container profile-inner">
+        <figure class="profile-media">
+          <img src="auliaprofile.png" alt="Foto potret Aulia Adzkia Rahmah" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="profile-info">
+          <p class="section-eyebrow">The Main Character</p>
+          <h2 class="profile-name">Aulia Adzkia Rahmah</h2>
+          <p class="profile-date">20 Desember 2006</p>
+          <p class="profile-bio">
+            Selamat datang di halaman spesial ulang tahun ke-20. Ciyeeee udah 20 tahun aja nih yeeee, semoga makin dewasa, makin sehat, dan makin bahagia, oiya makin cantik juga deh.
+            Jadiii website ini aku buat khusus sebagai pengingat seberapa berharganya kamu wahai Aulia Adzkia Rahmah buat orang-orang di sekitar kamu.
+          </p>
+
+          <!-- Tag peran ala Portfolio -->
+          <ul class="role-tags" aria-label="Peran dan julukan">
+            <li>20th Level Unlocked</li>
+            <li>Daughter</li>
+            <li>Sister</li>
+            <li>Lovely Woman</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RECAP / FEATURED CHAPTERS (6 KARTU) -->
+    <section id="recap" class="recap">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Featured Chapters</p>
+          <h2 class="section-title">Selected Moments</h2>
+        </div>
+
+        <div class="card-grid">
+
+          <!-- Kartu 1 (Teks asli dari wireframe) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="20nihye.png" alt="Momen spesial ulang tahun ke-20 Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 01 &bull; Milestone</p>
+              <h3 class="card-title">20 nih yeeee</h3>
+              <p class="card-text">
+                Selamat yaa, sekarang umur dan tanggal kelahiran sudah sama. Your next step will be tough, but I believe you can do it, because you are the second-strongest girl I know.
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 2 (Teks asli + checkbox interaktif) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="thankies.png" alt="Foto apresiasi untuk Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 02 &bull; Appreciation</p>
+              <h3 class="card-title">Thankiiess Auliaaaa</h3>
+              <p class="card-text">
+                Terimakasii looo sudah hidup selama 20 tahun jadi perempuan yang cantik, tangguh,
+                dan walaupun suka agak oon tapi tetap sangat berarti for your mom, your brother, and your lovely man.
+              </p>
+
+              <!-- Pilihan hanya satu; status diperbarui setelah jawaban berubah. -->
+              <fieldset class="card-poll">
+                <legend>Setuju nggak nih?</legend>
+                <label class="poll-option" for="opt-yes">
+                  <input type="radio" id="opt-yes" name="setuju" value="iyaaa" checked>
+                  Iyaaa
+                </label>
+                <label class="poll-option" for="opt-no">
+                  <input type="radio" id="opt-no" name="setuju" value="engga">
+                  Engga
+                </label>
+              </fieldset>
+              <p class="poll-response" id="poll-response" role="status" aria-live="polite">Tersimpan: Iyaaa</p>
+            </div>
+          </article>
+
+          <!-- Kartu 3 (Usulan: ganti dengan cerita random/lucu) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="insole.png" alt="Momen random dan lucu Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 03 &bull; Fun Archive</p>
+              <h3 class="card-title">Momen Random Favorit</h3>
+              <p class="card-text">
+                <!-- Ganti dengan anekdot singkat / kejadian paling kocak bareng Aulia -->
+                Momen itu terjadi ketika aku membelikan kamu sepatu Vans yang kegedean. Lucunya,
+                my lovely girl beli ganjelan sepatu sampai dua biar bisa pake sepatu itu. Maaf yaa, Aulia, sepatunya kegedean.
+
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 4 (Usulan: ganti dengan foto/memori terbaik) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="dbl.png" alt="Foto favorit bersama Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 04 &bull; Best Frame</p>
+              <h3 class="card-title">Favorit Sepanjang Tahun</h3>
+              <p class="card-text">
+                <!-- Ganti dengan cerita di balik foto favorit -->
+                Cerita yang kita bikin tahun ini dan yang jadi favorit aku adalah NONTON DBL
+                akhirnya yaa kesampean juga nribun with my lovely girl. I love the ambience yang tidak kampungan,
+                yang bikin aku enjoy watching the game with you karena ambience tersebut membuat minim drama.
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 5 (Usulan: sifat/kebiasaan khas) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="lola.png" alt="Detail hal kecil tentang Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 05 &bull; Little Things</p>
+              <h3 class="card-title">Hal Kecil yang Bikin Kangen</h3>
+              <p class="card-text">
+                <!-- Bisa diisi list singkat hal-hal kecil yang kamu suka dari dia -->
+                Mulai dari badannya, mukanya, sampai momen oon yang bikin orang sekitar marah tapi nggak lama
+                (tapi kayaknya dibanding kangen lebih sering mengkhayal something bareng Aulia di khayalan itu).
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 6 (Usulan: penutup / langkah ke depan) -->
+          <article class="recap-card">
+            <figure class="card-media">
+              <img src="lebaran.png" alt="Harapan untuk masa depan Aulia" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Chapter 06 &bull; Roadmap</p>
+              <h3 class="card-title">Next Chapter: Era 20+</h3>
+              <p class="card-text">
+                <!-- Ganti dengan harapan spesifik atau janji kecil buat tahun depan -->
+                Di kepala dua ini, semoga semua langkahmu dilancarkan, makin sehat, makin bahagia,
+                dan nggak pernah lupa kalau ada banyak orang yang selalu dukung kamu.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRAITS / CORE SKILLS (SENTUHAN PORTOFOLIO) -->
+    <section id="traits" class="traits">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Opinion From You and From Your Lovely Man</p>
+          <h2 class="section-title">What Makes You Special</h2>
+        </div>
+
+        <form class="traits-form" id="traits-form">
+          <label for="self-opinion">Menurut Aulia, hal yang membuat kamu spesial apa?</label>
+          <div class="traits-input-row">
+            <input
+              id="self-opinion"
+              name="opinion"
+              type="text"
+              maxlength="120"
+              placeholder="Tulis jawabanmu di sini..."
+              autocomplete="off"
+              required
+            >
+            <button class="btn-primary" type="submit">Lihat</button>
+          </div>
+          <p class="traits-hint">Tekan Enter untuk lanjut</p>
+        </form>
+      </div>
+    </section>
+
+    <dialog class="traits-dialog" id="traits-dialog" aria-labelledby="traits-dialog-title">
+      <div class="traits-dialog-header">
+        <div>
+          <p class="section-eyebrow">Jawaban Aulia</p>
+          <h2 id="traits-dialog-title">Menarik juga...</h2>
+        </div>
+        <button class="dialog-close" type="button" aria-label="Tutup dialog">&times;</button>
+      </div>
+      <blockquote class="traits-opinion" id="traits-opinion"></blockquote>
+      <p class="traits-dialog-intro">Tapi ada beberapa hal yang orang-orang terdekat juga lihat dari kamu:</p>
+      <ul class="traits-list">
+        <li class="trait-item">
+          <h3>Tangguh</h3>
+          <p>Tetap bisa jalan terus meskipun hari-harinya nggak selalu gampang dijailin temen, diomelin ibu, tekanan dari BEM, dan lain-lain.</p>
+        </li>
+        <li class="trait-item">
+          <h3>Penyayang</h3>
+          <p>Selalu berarti besar buat ibu, mas, your friends and your big fams, and also your lovely man.</p>
+        </li>
+        <li class="trait-item">
+          <h3>Agak Oon</h3>
+          <p>Justru ini yang bikin interaksi selalu ada-ada aja dan penuh keheranan yaa, intinya suka lupa mana kanan mana kiri.</p>
+        </li>
+      </ul>
+    </dialog>
+
+    <!-- 5. CLOSING WISHES / CALL TO ACTION -->
+    <section id="wishes" class="wishes">
+      <div class="container wishes-inner">
+        <p class="section-eyebrow">Final Note</p>
+        <h2>Happy 20th Birthday, Aulia Adzkia Rahmah!</h2>
+        <p>
+          Terima kasih sudah bertahan dan tumbuh sampai sejauh ini.
+          Selamat menikmati umur baru semoga bab 20-an ini penuh kabar baik buat kamu.
+          Teruslah jadi versi terbaik kamu, terus tumbuh, jangan lupa sholat. 
+          I will always be here to support you, love you, and make sure you are happy.
+        </p>
+        <p class="wishes-sign">— Made with love by your lovely man</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">AAR<span>.20</span></a>
+        <p>Birthday Recap &bull; Edition 20.0</p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="#hero">Overview</a></li>
+            <li><a href="#profile">Profil Aulia Adzkia Rahmah</a></li>
+            <li><a href="#recap">6 Chapter Recap</a></li>
+            <li><a href="#traits">Opinion From You and From Your Lovely Man</a></li>
+            <li><a href="#wishes">Final Note</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Profil Singkat</h3>
+          <ul>
+            <li>Nama: Aulia Adzkia Rahmah</li>
+            <li>Lahir: 20 Desember 2006</li>
+            <li>Milestone: Golden Birthday</li>
+            <li>Status: Resmi 20 Tahun</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Special Credits</h3>
+          <ul>
+            <li>Untuk: Aulia</li>
+            <li>Support System: Mom &amp; Brother</li>
+            <li>Dibuat oleh: Your lovely man</li>
+            <li>Tanggal Rilis: 20 Desember 2026</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Birthday Recap — Dedicated to Aulia Adzkia Rahmah.</p>
+    </div>
+  </footer>
+
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const mainNav = document.querySelector('#main-nav');
+
+  function setMenuOpen(isOpen) {
+    mainNav.classList.toggle('is-open', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+  }
+
+  menuToggle.addEventListener('click', () => {
+    setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  mainNav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setMenuOpen(false);
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.header-inner')) setMenuOpen(false);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+
+    if (traitsDialog?.open) {
+      traitsDialog.close();
+      return;
+    }
+
+    if (menuToggle.getAttribute('aria-expanded') === 'true') {
+      setMenuOpen(false);
+      menuToggle.focus();
+    }
+  });
+
+  document.querySelectorAll('input[name="setuju"]').forEach((choice) => {
+    choice.addEventListener('change', () => {
+      document.querySelector('#poll-response').textContent = `Tersimpan: ${choice.value === 'iyaaa' ? 'Iyaaa' : 'Engga'}`;
+    });
+  });
+
+  document.querySelectorAll('.profile-media img, .card-media img').forEach((image) => {
+    const showFallback = () => {
+      const media = image.parentElement;
+      if (media.classList.contains('is-unavailable')) return;
+
+      image.hidden = true;
+      media.classList.add('is-unavailable');
+      media.setAttribute('role', 'img');
+      media.setAttribute('aria-label', `${image.alt}. Foto belum ditambahkan.`);
+
+      const fallback = document.createElement('span');
+      fallback.className = 'image-fallback';
+      fallback.textContent = 'Foto belum ditambahkan';
+      media.append(fallback);
+    };
+
+    image.addEventListener('error', showFallback);
+    if (image.complete && image.naturalWidth === 0) showFallback();
+  });
+
+  const traitsForm = document.querySelector('#traits-form');
+  const opinionInput = document.querySelector('#self-opinion');
+  const traitsDialog = document.querySelector('#traits-dialog');
+
+  traitsForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const opinion = opinionInput.value.trim();
+
+    if (!opinion) {
+      opinionInput.setCustomValidity('Tulis jawabanmu dulu ya.');
+      opinionInput.reportValidity();
+      return;
+    }
+
+    opinionInput.setCustomValidity('');
+    document.querySelector('#traits-opinion').textContent = `“${opinion}”`;
+    traitsDialog.showModal();
+  });
+
+  opinionInput.addEventListener('input', () => opinionInput.setCustomValidity(''));
+  document.querySelector('.dialog-close').addEventListener('click', () => traitsDialog.close());
+  traitsDialog.addEventListener('click', (event) => {
+    if (event.target === traitsDialog) traitsDialog.close();
+  });
+</script>
+</body>
+</html>
