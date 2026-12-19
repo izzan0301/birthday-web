@@ -1177,6 +1177,153 @@ section[id] {
   }
 }
 
+/* ----------------- 9. MUSIK LATAR & OVERLAY PEMBUKA ----------------- */
+body.is-locked {
+  overflow: hidden;
+}
+
+.music-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(238, 225, 217, 0.94), transparent 48%),
+    radial-gradient(circle at 82% 18%, rgba(240, 234, 216, 0.95), transparent 46%),
+    radial-gradient(circle at 75% 85%, rgba(220, 229, 220, 0.88), transparent 46%),
+    rgba(245, 242, 235, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.music-overlay[hidden] {
+  display: none;
+}
+
+.music-overlay-card {
+  width: min(100%, 460px);
+  padding: clamp(2rem, 5vw, 2.75rem) clamp(1.5rem, 4vw, 2.35rem);
+  text-align: center;
+  background: var(--bg-surface);
+  border: var(--border);
+  border-top: 4px solid var(--pink-deep);
+  border-radius: var(--radius-md);
+  box-shadow: 0 20px 60px rgba(34, 40, 34, 0.12);
+  animation: overlayFadeIn 0.35s ease;
+}
+
+.music-overlay-card .section-eyebrow {
+  margin-bottom: 0.65rem;
+}
+
+#music-overlay-title {
+  margin-bottom: 0.85rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 5vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.music-overlay-text {
+  max-width: 36ch;
+  margin: 0 auto 1.75rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.music-open-btn {
+  padding: 0.85rem 2rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--bg-surface);
+  background: var(--pink-deep);
+  border: 1px solid var(--pink-deep);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 8px 20px rgba(158, 73, 57, 0.22);
+}
+
+.music-open-btn::after {
+  content: none;
+}
+
+.music-open-btn:hover {
+  color: var(--bg-surface);
+  background: var(--ink);
+  border-color: var(--ink);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(34, 40, 34, 0.22);
+}
+
+.music-open-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(34, 40, 34, 0.18);
+}
+
+.music-toggle {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.6rem 1.05rem;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--bg-surface);
+  background: var(--ink);
+  border: 1px solid rgba(251, 250, 246, 0.2);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 8px 24px rgba(34, 40, 34, 0.22);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.music-toggle[hidden] {
+  display: none;
+}
+
+.music-toggle[aria-pressed="false"] {
+  color: var(--ink);
+  background: var(--bg-surface);
+  border: var(--border);
+  box-shadow: 0 8px 24px rgba(34, 40, 34, 0.12);
+}
+
+.music-toggle:hover {
+  color: var(--bg-surface);
+  background: var(--pink-deep);
+  border-color: var(--pink-deep);
+  transform: translateY(-2px);
+}
+
+.music-toggle:active {
+  transform: translateY(0);
+}
+
+@media (min-width: 700px) {
+  .music-toggle {
+    right: 1.5rem;
+    bottom: 1.5rem;
+  }
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
