@@ -8,6 +8,44 @@
 </head>
 <body>
 
+  <!-- ================= MUSIK LATAR & OVERLAY PEMBUKA ================= -->
+  <!-- Pastikan nama file & ekstensinya persis sama dengan output:
+       [uri]::EscapeDataString((Get-ChildItem *SpotiDown* -Name)) -->
+  <audio
+    id="bg-music"
+    src="./SpotiDown.App%20-%20Selamat%20Ulang%20Tahun%20-%20Jamrud.mp3"
+    loop
+    preload="auto"
+  ></audio>
+
+  <div
+    id="music-overlay"
+    class="music-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="music-overlay-title"
+  >
+    <div class="music-overlay-card">
+      <p class="section-eyebrow">Golden Birthday Edition &bull; 20.12.2026</p>
+      <h2 id="music-overlay-title">Happy 20th Birthday, Aulia!</h2>
+      <p class="music-overlay-text">
+        Ada sedikit hadiah spesial buat kamu. Klik tombol di bawah untuk membuka ucapan sekaligus memutar musik.
+      </p>
+      <button id="open-btn" class="btn-primary music-open-btn" type="button">Buka Ucapan</button>
+    </div>
+  </div>
+
+  <button
+    id="music-toggle"
+    class="music-toggle"
+    type="button"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    hidden
+  >
+    ⏸ Pause
+  </button>
+
   <!-- ================= HEADER / NAVIGASI ================= -->
   <header class="site-header">
     <div class="container header-inner">
@@ -423,6 +461,57 @@
   document.querySelector('.dialog-close').addEventListener('click', () => traitsDialog.close());
   traitsDialog.addEventListener('click', (event) => {
     if (event.target === traitsDialog) traitsDialog.close();
+  });
+
+  // Kontrol musik latar & layar pembuka
+  const bgMusic = document.querySelector('#bg-music');
+  const musicOverlay = document.querySelector('#music-overlay');
+  const openBtn = document.querySelector('#open-btn');
+  const musicToggle = document.querySelector('#music-toggle');
+
+  function syncMusicButton() {
+    const isPlaying = !bgMusic.paused;
+    musicToggle.textContent = isPlaying ? '⏸ Pause' : '▶ Play';
+    musicToggle.setAttribute('aria-pressed', String(isPlaying));
+    musicToggle.setAttribute('aria-label', isPlaying ? 'Jeda musik latar' : 'Putar musik latar');
+  }
+
+  document.body.classList.add('is-locked');
+
+  bgMusic.addEventListener('play', syncMusicButton);
+  bgMusic.addEventListener('pause', syncMusicButton);
+  bgMusic.addEventListener('error', () => {
+    console.error('File audio gagal dimuat. Cek nama file dan ekstensi di src:', bgMusic.src);
+    musicToggle.textContent = '▶ Play';
+    musicToggle.setAttribute('aria-pressed', 'false');
+  });
+
+  openBtn.addEventListener('click', () => {
+    bgMusic.volume = 0.7;
+    musicOverlay.hidden = true;
+    musicOverlay.style.display = 'none';
+    document.body.classList.remove('is-locked');
+    musicToggle.hidden = false;
+
+    bgMusic.play()
+      .then(syncMusicButton)
+      .catch((error) => {
+        console.error('Gagal memutar audio:', error);
+        syncMusicButton();
+      });
+  });
+
+  musicToggle.addEventListener('click', () => {
+    if (bgMusic.paused) {
+      bgMusic.play()
+        .then(syncMusicButton)
+        .catch((error) => {
+          console.error('Gagal memutar audio:', error);
+          syncMusicButton();
+        });
+    } else {
+      bgMusic.pause();
+    }
   });
 </script>
 </body>
